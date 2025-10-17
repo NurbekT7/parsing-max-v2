@@ -66,7 +66,7 @@ class DeviceAdmin(admin.ModelAdmin):
                 "price",
             )
         }),
-        ("Детали ремонта / гарантий", {
+        ("Гарантия", {
             "fields": (
                 ("display_status", "display_warranty_date", "display_used_date"),
                 ("case_status", "case_warranty_date", "case_used_date"),
@@ -78,9 +78,9 @@ class DeviceAdmin(admin.ModelAdmin):
             "classes": ("wide", "repair-details-section"),
             "description": "💡 Выберите статус для каждой детали. При выборе 'Заменено (гарантия)' автоматически установится дата окончания гарантии."
         }),
-        ("Служебная информация", {
-            "fields": ("created_at",),
-        }),
+        # ("Служебная информация", {
+        #     "fields": ("created_at",),
+        # }),
     )
 
     class Media:
